@@ -1,7 +1,7 @@
 ---
 title: Rapid Prototyping Lab MOTD
 ---
-## 12/2/26 — Academic Prints, Job Limits & Lab Safety
+## 12/02/26 — Academic Prints, Job Limits & Lab Safety
 
 - **Academic prints only:** Personal prints are suspended until the end of finals week. Academic coursework takes priority—do not submit personal jobs.
 - **One active job per user:** You may only have one job running or queued at a time (you can combine multiple parts onto a single build plate). If a print exceeds 12 hours, email [smithama@lafayette.edu](mailto:smithama@lafayette.edu) for approval first.
