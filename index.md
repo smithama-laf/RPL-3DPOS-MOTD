@@ -1,11 +1,11 @@
 ---
 title: Rapid Prototyping Lab MOTD
 ---
-## 12/02/26 — Academic Prints, Limitations & Lab Expectations
+## 12/2/26 — Academic Prints, Job Limits & Lab Safety
 
-- Personal prints are to be suspended until the end of finals week. Academic use takes precedence. Please do not submit personal prints right now.
-- Printers are now limited to one job per user. You can print multiple parts on a single job. If your print exceeds 12 hours, [contact me](mailto:smithama@lafayette.edu) for guidance.
-- The chair has been returned. Do not leave it in the middle of the lab. It is a hazard. Do not touch the step stools for any reason.
+- **Academic prints only:** Personal prints are suspended until the end of finals week. Academic coursework takes priority—do not submit personal jobs.
+- **One active job per user:** You may only have one job running or queued at a time (you can combine multiple parts onto a single build plate). If a print exceeds 12 hours, email [smithama@lafayette.edu](mailto:smithama@lafayette.edu) for approval first.
+- **Lab safety:** Keep the lab chair pushed in and out of walkways—leaving it in the middle of the room is a hazard. Do not use the step stools for any reason (including seating); continued misuse will result in revoked lab access.
   
 ## 11/12/26 — Maintenance Mode & Paid Lab Assistant Position
 
