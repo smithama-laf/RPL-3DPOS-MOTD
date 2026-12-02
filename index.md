@@ -8,23 +8,23 @@ title: Rapid Prototyping Lab MOTD
   summary { cursor: pointer; font-weight: 600; }
 </style>
 
-<details open>
-<summary>11/12/26 — Maintenance Mode &amp; Paid Lab Assistant Position</summary>
+<details open markdown="1">
+<summary>11/12/26 — Maintenance Mode & Paid Lab Assistant Position</summary>
 
 * Printers in maintenance mode are under repair/observation. Don’t attempt to print on them. Printers continue to be taken offline due to student misuse of various kinds.
 * If any freshman or sophomore is interested in a paid position, assisting with the lab, contact me at [smithama@lafayette.edu](mailto:smithama@lafayette.edu).
 
 </details>
 
-<details>
-<summary>9/30/26 — Room Presence &amp; Bed Clearing Policy</summary>
+<details markdown="1">
+<summary>9/30/26 — Room Presence & Bed Clearing Policy</summary>
 
 * Do not send jobs to the printers without being present in the room, clearing the bed, inspecting the machine, etc.
   * Using these printers is a privilege. Continued misuse will result in revocation.
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>5/22/26 — Modern View Interface Available</summary>
 
 * The new interface is now available. Click your name in the top right corner and select **Enable Modern View for me** to switch.
@@ -32,7 +32,7 @@ title: Rapid Prototyping Lab MOTD
 
 </details>
 
-<details>
+<details markdown="1">
 <summary>4/23/26 — Do Not Post-Process Other Users’ Prints</summary>
 
 * Do not post-process other users’ prints. Do not remove **supports** or attached **brim**.
@@ -41,8 +41,8 @@ title: Rapid Prototyping Lab MOTD
 
 </details>
 
-<details>
-<summary>04/01/26 — AMS Failover &amp; Manual Slot Selection</summary>
+<details markdown="1">
+<summary>04/01/26 — AMS Failover & Manual Slot Selection</summary>
 
 * **AMS failover enabled**: all PLA slots are internally set to “black” so the AMS can auto-switch if a spool runs out.
 * You must manually choose the desired slot/color when starting a job.
@@ -50,8 +50,8 @@ title: Rapid Prototyping Lab MOTD
 
 </details>
 
-<details>
-<summary>12/12/25 — AMS Filament Feed &amp; Pull-Back Errors</summary>
+<details markdown="1">
+<summary>12/12/25 — AMS Filament Feed & Pull-Back Errors</summary>
 
 * If you see either of the following errors in your print log:
   * *Printer error: 117473285 :* ***The AMS failed to send out filament***. *You can clip the end of your filament flat, and reinsert. If this message persists, please check the PTFE tubes in AMS for any signs of wear and tear.*
