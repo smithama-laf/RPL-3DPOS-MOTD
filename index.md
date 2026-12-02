@@ -1,7 +1,7 @@
 ---
 title: Rapid Prototyping Lab MOTD
 ---
-## 11/12/26 — Academic Prints, Limitations & Lab Expectations
+## 12/02/26 — Academic Prints, Limitations & Lab Expectations
 
 - Personal prints are to be suspended until the end of finals week. Academic use takes precedence. Please do not submit personal prints right now.
 - Printers are now limited to one job per user. You can print multiple parts on a single job. If your print exceeds 12 hours, [contact me](mailto:smithama@lafayette.edu) for guidance.
